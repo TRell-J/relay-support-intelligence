@@ -172,7 +172,6 @@ Every non-obvious decision is recorded with its rejected alternatives in [`docs/
 | [`docs/DECISIONS.md`](docs/DECISIONS.md) | Every architectural and product decision, with alternatives rejected |
 | [`docs/DATA_DICTIONARY.md`](docs/DATA_DICTIONARY.md) | Entities, the 25-type event taxonomy, derivation formulas |
 | [`docs/DEMO_SCRIPT.md`](docs/DEMO_SCRIPT.md) | Seven beats with expected state |
-| [`docs/ROLE_SIGNAL_MAP.md`](docs/ROLE_SIGNAL_MAP.md) | What each part of the build is meant to evidence |
 | [`tests/acceptance.spec.md`](tests/acceptance.spec.md) | ~60 acceptance criteria, each mapped to a named test |
 
 ## Optional Claude adapter
